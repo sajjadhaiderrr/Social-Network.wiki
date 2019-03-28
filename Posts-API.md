@@ -106,3 +106,86 @@ GetPostsResponse:
     ]
 }
 ```
+## Endpoint: /posts/{post_id}
+### Request
+```
+/posts/{post_id}:
+    get:
+      summary: Get a single post
+      description: Access to a single post with id = `post_id`
+      tags:
+        - post
+      parameters:
+        - name: post_id
+          in: path
+          description: Post ID
+          schema:
+            type: string
+          required: true
+      responses:
+        "200":
+          $ref: "#/components/responses/GetOnePostResponse"
+```
+### Response
+```
+GetOnePostResponse:
+      description: Get a single post response
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              query:
+                type: string
+                example: "getPost"
+              post:
+                $ref: "#/components/schemas/Post"
+```
+### Example: /posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420
+```
+{
+    "query": "getPost",
+    "post": {
+        "postid": "2a67f3c3-c4b8-4a66-97a2-8662f7be8420",
+        "postauthor": {
+            "id": "873de72f-7363-4cdc-b685-1754e9016f1b",
+            "email": "a@gmail.com",
+            "bio": "None",
+            "host": "http://127.0.0.1:8000",
+            "first_name": "a",
+            "last_name": "a",
+            "displayName": "sdasdd",
+            "url": "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b",
+            "github": "https://test@github.com"
+        },
+        "title": "123",
+        "source": "http://127.0.0.1:8000/posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420",
+        "origin": "http://127.0.0.1:8000/posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420",
+        "description": "123",
+        "contentType": "text/plain",
+        "published": "2019-03-27T14:21:55.021876-06:00",
+        "content": "123",
+        "visibility": "PUBLIC",
+        "visibleTo": "",
+        "unlisted": false,
+        "commentslist": [
+            {
+                "commentid": "f561f2a3-9253-4f9d-937f-f0a88a02e2db",
+                "author": "873de72f-7363-4cdc-b685-1754e9016f1b",
+                "post": "2a67f3c3-c4b8-4a66-97a2-8662f7be8420",
+                "comment": "123",
+                "contentType": "text/plain",
+                "published": "2019-03-27T14:23:14.349468-06:00"
+            },
+            {
+                "commentid": "08d8226f-7df3-4ced-890f-feefbbb1c37f",
+                "author": "873de72f-7363-4cdc-b685-1754e9016f1b",
+                "post": "2a67f3c3-c4b8-4a66-97a2-8662f7be8420",
+                "comment": "saddasd",
+                "contentType": "text/plain",
+                "published": "2019-03-27T14:23:25.705997-06:00"
+            }
+        ]
+    }
+}
+```
