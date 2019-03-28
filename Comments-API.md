@@ -1,7 +1,7 @@
 ## Endpoint: /posts/{post_id}/comments
 ### Request
 ```
-  /posts/{post_id}/comments:
+/posts/{post_id}/comments:
     get:
       summary: Get comments of a post
       tags:
