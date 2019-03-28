@@ -1,3 +1,4 @@
+# Request
 ```
 /posts:
     get:
@@ -19,7 +20,7 @@
         "200":
           $ref: "#/components/responses/GetPostsResponse"
 ```
-
+# Response
 ```
 GetPostsResponse:
       description: Get posts response
