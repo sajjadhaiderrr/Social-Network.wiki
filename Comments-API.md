@@ -88,7 +88,7 @@ GetCommentsResponse:
                 example: "http://service/posts/{post_id}/comments?page=3"
               comments:
                 $ref: "#/components/schemas/ArrayOfComments"
-    CreateCommentResponse:
+CreateCommentResponse:
       description: Create comment response
       content:
         application/json:
@@ -105,7 +105,7 @@ GetCommentsResponse:
               query: addComment
               type: true
               message: Comment added
-    CreateCommentResponse403:
+CreateCommentResponse403:
       description: Fail to create comment response
       content:
         application/json:
