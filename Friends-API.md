@@ -88,8 +88,21 @@ IfFriendsResponse:
                 example: ['http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013', 'http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891']
 
 ```
-### Example: GET /posts/?page=1&size=1
+### Example: GET /author/873de72f-7363-4cdc-b685-1754e9016f1b/friends
 ```
+{
+    "query": "friends",
+    "authors": [
+        "b8f360fe-e5fc-4935-a9b6-1725068437ab"
+    ]
+}
+```
+### Example: POST /author/873de72f-7363-4cdc-b685-1754e9016f1b/friends
+```
+BODY:
+
+RESPONSE:
+
 ```
 
 ## Endpoint: /friendrequest
@@ -161,10 +174,10 @@ MakeFriendRequestResponse:
               message:
                 type: string
                 example: 'Friend request sent'
-
 ```
 ### Example: POST /friendrequest (*Include **Authorization** header with user:password")
 ```
+BODY:
 {"author":{
       "id": "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b",
       "host": "http://127.0.0.1:8000",
@@ -178,7 +191,7 @@ MakeFriendRequestResponse:
       "url": "http://127.0.0.1:8000/author/b8f360fe-e5fc-4935-a9b6-1725068437ab"
 }}
 
-**RESPONSE:**
+RESPONSE:
 {
       "query": "friendrequest", 
       "message": "Your friend request is sent successfully.", 
