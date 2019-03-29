@@ -1,6 +1,6 @@
 ## Endpoints List:
 *[/author/{author_id}/friends](#1)*<br>
-*[/friendrequest](#2)*
+*[/friendrequest](#2)*<br>
 *[/author/{author1_id}/friends/{author2_id}](#3)*
 
 
