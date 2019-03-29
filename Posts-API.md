@@ -305,5 +305,91 @@ GetPostsResponse:
             "visibleTo": "",
             "unlisted": false,
             "commentslist": []
-        },
+        }, ...
+```
+## Endpoint: /author/{author_id}/posts
+### Request
+```
+/author/{author_id}/posts:
+    get:
+      summary: Get all publicly visible posts to current user
+      description: (all posts made by `author_id` visible to the currently authenticated user)
+      tags:
+        - post
+      parameters:
+        - name: author_id
+          in: path
+          description: Author ID
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          $ref: "#/components/responses/GetPostsResponse"
+```
+### Response
+```
+GetPostsResponse:
+      description: Get posts response
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              query:
+                type: string
+                example: posts
+              count:
+                type: integer
+                description: Number of posts
+                example: 1023
+              size:
+                type: integer
+                description: Page size
+                example: 50
+              next:
+                type: string
+                description: Next page url
+                example: "http://service/author/posts?page=5"
+              previous:
+                type: string
+                description: Previous page url
+                example: " http://service/author/posts?page=3"
+              posts:
+                $ref: "#/components/schemas/ArrayOfPosts"
+```
+### Example: GET /author/873de72f-7363-4cdc-b685-1754e9016f1b/posts
+```
+{
+    "query": "posts",
+    "count": 3,
+    "size": 3,
+    "previous": "None",
+    "next": "None",
+    "posts": [
+        {
+            "postid": "f80d0e79-de04-468a-8875-38181f8aee4b",
+            "postauthor": {
+                "id": "873de72f-7363-4cdc-b685-1754e9016f1b",
+                "email": "a@gmail.com",
+                "bio": "None",
+                "host": "http://127.0.0.1:8000",
+                "first_name": "a",
+                "last_name": "a",
+                "displayName": "sdasdd",
+                "url": "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b",
+                "github": "https://test@github.com"
+            },
+            "title": "12412e",
+            "source": "http://127.0.0.1:8000/posts/f80d0e79-de04-468a-8875-38181f8aee4b",
+            "origin": "http://127.0.0.1:8000/posts/f80d0e79-de04-468a-8875-38181f8aee4b",
+            "description": "12e1e2e",
+            "contentType": "text/plain",
+            "published": "2019-03-27T14:51:38.152749-06:00",
+            "content": "21e2",
+            "visibility": "PUBLIC",
+            "visibleTo": "",
+            "unlisted": false,
+            "commentslist": []
+        }, ...
 ```
