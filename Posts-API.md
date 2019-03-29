@@ -189,10 +189,6 @@ GetOnePostResponse:
     }
 }
 ```
-
-
-
-```
 ## Endpoint: /author/posts
 ### Request
 ```
