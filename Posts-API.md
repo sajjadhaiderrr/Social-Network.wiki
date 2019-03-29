@@ -52,7 +52,7 @@ GetPostsResponse:
               posts:
                 $ref: "#/components/schemas/ArrayOfPosts"
 ```
-### Example: /posts/?page=1&size=1
+### Example: GET /posts/?page=1&size=1
 ```
 {
     "query": "getPosts",
@@ -141,7 +141,7 @@ GetOnePostResponse:
               post:
                 $ref: "#/components/schemas/Post"
 ```
-### Example: /posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420
+### Example: GET /posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420
 ```
 {
     "query": "getPost",
