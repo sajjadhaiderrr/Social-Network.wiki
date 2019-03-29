@@ -47,13 +47,12 @@
             schema:
               type: object
               properties:
-                query:
+                comment:
                   type: string
-                  required: true
-                  example: addComment
-                post:
-                  $ref: "#/components/schemas/Comment"
-
+                  example: 'my comment'
+                contentType:
+                  type: string
+                  example: 'text/plain'
       responses:
         "200":
           $ref: "#/components/responses/CreateCommentResponse"
@@ -145,13 +144,18 @@ CreateCommentResponse403:
     ]
 }
 ```
-### Example: POST /posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420
+### Example: POST /posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420/comments
 ```
 REQUEST:
 {
+    "comment": "test",
+    "contentType": "text/plain"
 }
 
 RESPONSE:
 {
+    "query": "addComment",
+    "type": true,
+    "message": "Successfully added comment."
 }
 ```
