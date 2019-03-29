@@ -1,3 +1,6 @@
+## Endpoints List:
+
+
 ## Endpoint: /author/{author_id}/friends
 ### Request
 ```
