@@ -106,8 +106,17 @@ IfFriendsResponse:
 ### Example: POST /author/873de72f-7363-4cdc-b685-1754e9016f1b/friends
 ```
 REQUEST:
-
+{
+	"query": "friends"
+	"author": 873de72f-7363-4cdc-b685-1754e9016f1b
+	"authors":["http://127.0.0.1:8000/author/b8f360fe-e5fc-4935-a9b6-1725068437ab"]
+}
 RESPONSE:
+{
+	"query": "friends"
+	"author": 873de72f-7363-4cdc-b685-1754e9016f1b
+	"authors":["http://127.0.0.1:8000/author/b8f360fe-e5fc-4935-a9b6-1725068437ab"]
+}
 
 ```
 
