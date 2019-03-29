@@ -1,5 +1,7 @@
 ## Endpoints List:
 *[/author/{author_id}/friends](#1)*
+*[/friendrequest](#2)*
+
 
 ## Endpoint: <a name="1">*/author/{author_id}/friends*</a>
 ### Request
@@ -108,7 +110,7 @@ RESPONSE:
 
 ```
 
-## Endpoint: /friendrequest
+## Endpoint: <a name="2">*/friendrequest*</a>
 ### Request
 ```
 /friendrequest:
