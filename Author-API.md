@@ -1,6 +1,6 @@
 ## Endpoints List:
-*[/posts/{post_id}/comments](#1)*<br>
-## Endpoint: /author/{author_id}
+*[/author/{author_id}](#1)*<br>
+## Endpoint: <a name="1">*/author/{author_id}*</a>
 ### Request
 ```
 /author/{author_id}:
