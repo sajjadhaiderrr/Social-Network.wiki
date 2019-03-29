@@ -1,6 +1,7 @@
 ## Endpoints List:
 *[/author/{author_id}/friends](#1)*<br>
 *[/friendrequest](#2)*
+*[/author/{author1_id}/friends/{author2_id}](#3)*
 
 
 ## Endpoint: <a name="1">*/author/{author_id}/friends*</a>
@@ -201,5 +202,71 @@ RESPONSE:
       "query": "friendrequest", 
       "message": "Your friend request is sent successfully.", 
       "success": true
+}
+```
+## Endpoint: <a name="3">*/author/{author1_id}/friends/{author2_id}*</a>
+### Request
+```
+/author/{author1_id}/friends/{author2_id}:
+    get:
+      summary: Ask if 2 authors are friends
+      description: |
+        STRIP the `http://` and `https://` from the URI in the restful query
+        If you need a template (optional): `GET http://service/author/<authorid1>/friends/<service2>/author/<authorid2>`
+        where `authorid1` = `de305d54-75b4-431b-adb2-eb6b9e546013` (actually `author` `http://service/author/de305d54-75b4-431b-adb2-eb6b9e546013` )
+        where `authorid2` =
+        `GET http://service/author/de305d54-75b4-431b-adb2-eb6b9e546013/friends/127.0.0.1%3A5454%2Fauthor%2Fae345d54-75b4-431b-adb2-fb6b9e547891`
+        Please escape / of IDs with %2F e.g. urllib.parse.quote( "http://service/author/whatever" , safe='~()*!.\'')
+      tags:
+        - friend
+      parameters:
+        - name: author1_id
+          in: path
+          description: Author ID
+          required: true
+          schema:
+            type: string
+        - name: author2_id
+          in: path
+          description: Author ID
+          required: true
+          schema:
+            type: string
+```
+### Response
+```
+responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  query:
+                    type: string
+                    example: friends
+                  friends:
+                    type: boolean
+                    example: true
+                  authors:
+                    type: array
+                    items:
+                      type: string
+                    example:
+                      [
+                        "http://host3/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+                        "http://host2/author/ae345d54-75b4-431b-adb2-fb6b9e547891",
+                      ]
+```
+### Example: GET /author/873de72f-7363-4cdc-b685-1754e9016f1b/friends/b8f360fe-e5fc-4935-a9b6-1725068437ab
+```
+{
+    "query": "friends",
+    "friends": true,
+    "authors": [
+        "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b",
+        "http://127.0.0.1:8000/author/b8f360fe-e5fc-4935-a9b6-1725068437ab"
+    ]
 }
 ```
