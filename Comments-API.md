@@ -1,3 +1,5 @@
+## Endpoints List:
+*[/posts/{post_id}/comments](#1)*<br>
 ## Endpoint: /posts/{post_id}/comments
 ### Request
 ```
