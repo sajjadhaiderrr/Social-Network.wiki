@@ -1,7 +1,7 @@
 ## Endpoints List:
 *[/author/{author_id}/friends](#1)*
 
-## Endpoint: /author/{author_id}/friends
+## Endpoint: <a name="1">*/author/{author_id}/friends*</a>
 ### Request
 ```
 /author/{author_id}/friends:
