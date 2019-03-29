@@ -102,7 +102,7 @@ IfFriendsResponse:
 ```
 ### Example: POST /author/873de72f-7363-4cdc-b685-1754e9016f1b/friends
 ```
-BODY:
+REQUEST:
 
 RESPONSE:
 
@@ -180,7 +180,7 @@ MakeFriendRequestResponse:
 ```
 ### Example: POST /friendrequest (*Include **Authorization** header with user:password")
 ```
-BODY:
+REQUEST:
 {"author":{
       "id": "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b",
       "host": "http://127.0.0.1:8000",
