@@ -312,7 +312,7 @@ GetPostsResponse:
             "commentslist": []
         }, ...
 ```
-## Endpoint: <a name="3">*/author/{author_id}/posts*</a>
+## Endpoint: <a name="4">*/author/{author_id}/posts*</a>
 ### Request
 ```
 /author/{author_id}/posts:
