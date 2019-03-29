@@ -1,4 +1,4 @@
-## Endpoint: /posts
+## Endpoint: /author/{author_id}/friends
 ### Request
 ```
 /author/{author_id}/friends:
