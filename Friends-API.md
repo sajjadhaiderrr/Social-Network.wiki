@@ -163,6 +163,21 @@ MakeFriendRequestResponse:
                 example: 'Friend request sent'
 
 ```
-### Example: GET ...
+### Example: POST /friendrequest
 ```
+{"author":{
+"id": "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b",
+"host": "http://127.0.0.1:8000",
+"displayName": "sdasdd",
+"url": "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b"
+},
+"friend":{
+"id": "http://127.0.0.1:8000/author/b8f360fe-e5fc-4935-a9b6-1725068437ab",
+"host": "http://127.0.0.1:8000",
+"displayName": "d",
+"url": "http://127.0.0.1:8000/author/b8f360fe-e5fc-4935-a9b6-1725068437ab"
+}}
+
+RESPONSE:
+{"query": "friendrequest", "message": "Your friend request is sent successfully.", "success": true}
 ```
