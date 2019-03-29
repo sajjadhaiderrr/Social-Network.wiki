@@ -1,5 +1,5 @@
 ## Endpoints List:
-
+*[/author/{author_id}/friends](#1)*
 
 ## Endpoint: /author/{author_id}/friends
 ### Request
