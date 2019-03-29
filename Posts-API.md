@@ -189,3 +189,125 @@ GetOnePostResponse:
     }
 }
 ```
+
+
+
+```
+## Endpoint: /author/posts
+### Request
+```
+/author/posts:
+    get:
+      summary: Posts that are visible to the currently authenticated user
+      tags:
+        - post
+      responses:
+        "200":
+          $ref: "#/components/responses/GetPostsResponse"
+
+    post:
+      summary: Create a post to the currently authenticated user
+      tags:
+        - post
+      requestBody:
+        description: Post properties
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query:
+                  type: string
+                  required: true
+                  example: createPost
+                post:
+                  $ref: "#/components/schemas/Post"
+      responses:
+        "200":
+          $ref: "#/components/responses/CreatePostResponse"
+```
+### Response
+```
+CreatePostResponse:
+      description: Create post response
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              query:
+                type: string
+              success:
+                type: boolean
+              message:
+                type: string
+            example:
+              query: createPost
+              type: true
+              message: Post created
+GetPostsResponse:
+      description: Get posts response
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              query:
+                type: string
+                example: posts
+              count:
+                type: integer
+                description: Number of posts
+                example: 1023
+              size:
+                type: integer
+                description: Page size
+                example: 50
+              next:
+                type: string
+                description: Next page url
+                example: "http://service/author/posts?page=5"
+              previous:
+                type: string
+                description: Previous page url
+                example: " http://service/author/posts?page=3"
+              posts:
+                $ref: "#/components/schemas/ArrayOfPosts"
+
+```
+### Example: GET /author/posts
+```
+{
+    "query": "posts",
+    "count": 3,
+    "size": 3,
+    "previous": "None",
+    "next": "None",
+    "posts": [
+        {
+            "postid": "f80d0e79-de04-468a-8875-38181f8aee4b",
+            "postauthor": {
+                "id": "873de72f-7363-4cdc-b685-1754e9016f1b",
+                "email": "a@gmail.com",
+                "bio": "None",
+                "host": "http://127.0.0.1:8000",
+                "first_name": "a",
+                "last_name": "a",
+                "displayName": "sdasdd",
+                "url": "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b",
+                "github": "https://test@github.com"
+            },
+            "title": "12412e",
+            "source": "http://127.0.0.1:8000/posts/f80d0e79-de04-468a-8875-38181f8aee4b",
+            "origin": "http://127.0.0.1:8000/posts/f80d0e79-de04-468a-8875-38181f8aee4b",
+            "description": "12e1e2e",
+            "contentType": "text/plain",
+            "published": "2019-03-27T14:51:38.152749-06:00",
+            "content": "21e2",
+            "visibility": "PUBLIC",
+            "visibleTo": "",
+            "unlisted": false,
+            "commentslist": []
+        },
+```
