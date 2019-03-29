@@ -91,3 +91,78 @@ IfFriendsResponse:
 ### Example: GET /posts/?page=1&size=1
 ```
 ```
+
+## Endpoint: /friendrequest
+### Request
+```
+/friendrequest:
+    post:
+      summary: Make a friend request
+      tags:
+        - friend
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query:
+                  type: string
+                  example: 'friendrequest'
+                author:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      example: 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013'
+                    host:
+                      type: string
+                      example: 'http://127.0.0.1:5454'
+                    displayName:
+                      type: string
+                      example: 'Greg Johnson'
+                    url:
+                      type: string
+                      example: 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013'
+                friend:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      example: 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281'
+                    host:
+                      type: string
+                      example: 'http://127.0.0.1:5454'
+                    displayName:
+                      type: string
+                      example: 'Lara Croft'
+                    url:
+                      type: string
+                      example: 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281'
+      responses:
+        '200':
+          $ref: '#/components/responses/MakeFriendRequestResponse'
+```
+### Response
+```
+MakeFriendRequestResponse:
+      description: Make friend request response
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              query:
+                type: string
+                example: 'friendrequest'
+              success:
+                type: boolean
+              message:
+                type: string
+                example: 'Friend request sent'
+
+```
+### Example: GET ...
+```
+```
