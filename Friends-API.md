@@ -1,4 +1,4 @@
-## Endpoints List:
+# Endpoints List:
 *[/author/{author_id}/friends](#1)*<br>
 *[/friendrequest](#2)*
 
