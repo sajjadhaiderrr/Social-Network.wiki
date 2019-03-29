@@ -3,7 +3,7 @@
 *[/posts/{post_id}](#2)*<br>
 *[/author/posts](#3)*<br>
 *[/author/{author_id}/posts](#4)*
-## Endpoint: /posts
+## Endpoint: <a name="1">*/posts*</a>
 ### Request
 ```
 /posts:
@@ -111,7 +111,7 @@ GetPostsResponse:
     ]
 }
 ```
-## Endpoint: /posts/{post_id}
+## Endpoint: <a name="2">*/posts/{post_id}*</a>
 ### Request
 ```
 /posts/{post_id}:
@@ -194,7 +194,7 @@ GetOnePostResponse:
     }
 }
 ```
-## Endpoint: /author/posts
+## Endpoint: <a name="3">*/author/posts*</a>
 ### Request
 ```
 /author/posts:
@@ -312,7 +312,7 @@ GetPostsResponse:
             "commentslist": []
         }, ...
 ```
-## Endpoint: /author/{author_id}/posts
+## Endpoint: <a name="3">*/author/{author_id}/posts*</a>
 ### Request
 ```
 /author/{author_id}/posts:
