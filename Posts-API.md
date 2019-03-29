@@ -1,7 +1,7 @@
 ## Endpoints List:
 *[/posts](#1)*<br>
-*[/posts/{post_id}](#2)*
-*[/author/posts](#3)*
+*[/posts/{post_id}](#2)*<br>
+*[/author/posts](#3)*<br>
 *[/author/{author_id}/posts](#4)*
 ## Endpoint: /posts
 ### Request
