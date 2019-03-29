@@ -1,4 +1,4 @@
-## Endpoint: /author/{author_id}/friends
+## Endpoint: /author/{author_id}
 ### Request
 ```
 /author/{author_id}:
@@ -73,6 +73,19 @@ Author:
           description: HATEOS url for Github API
           example: "http://github.com/gjohnson"
 ```
-### Example: GET /posts/?page=1&size=1
+### Example: GET /author/873de72f-7363-4cdc-b685-1754e9016f1b
 ```
+{
+    "query": "author",
+    "id": "873de72f-7363-4cdc-b685-1754e9016f1b",
+    "email": "a@gmail.com",
+    "bio": "None",
+    "host": "http://127.0.0.1:8000",
+    "first_name": "a",
+    "last_name": "a",
+    "displayName": "sdasdd",
+    "url": "http://127.0.0.1:8000/author/873de72f-7363-4cdc-b685-1754e9016f1b",
+    "github": "https://test@github.com",
+    "friends": []
+}
 ```
