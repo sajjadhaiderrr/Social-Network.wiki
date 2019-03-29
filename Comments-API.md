@@ -123,7 +123,7 @@ CreateCommentResponse403:
               type: false
               message: Comment not allowed
 ```
-### Example: /posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420/comments?size=1&page=1
+### Example: GET /posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420/comments?size=1&page=1
 ```
 {
     "query": "getComments",
@@ -141,5 +141,15 @@ CreateCommentResponse403:
             "published": "2019-03-27T14:23:14.349468-06:00"
         }
     ]
+}
+```
+### Example: POST /posts/2a67f3c3-c4b8-4a66-97a2-8662f7be8420
+```
+REQUEST:
+{
+}
+
+RESPONSE:
+{
 }
 ```
