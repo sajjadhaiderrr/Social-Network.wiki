@@ -1,1 +1,19 @@
 Welcome to the CMPUT404-Project wiki!
+
+## Group Member
+This is CMPUT404 project. This is a distributed social network. Written by:
+- Jiahao Guo
+- Hussain Khan
+- Sajjad Haider
+- Yizhou Zhao
+
+## Wiki Structure
+This project wiki contains the following parts
+- API endpoints
+- Project structure
+- Accomplished user stories
+- Page explanation
+## Reference
+- Django Rest framework: https://www.django-rest-framework.org/
+- django-bootstrap4: https://pypi.org/project/django-bootstrap4/
+- showdownjs: http://showdownjs.com/
