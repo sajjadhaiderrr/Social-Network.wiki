@@ -9,7 +9,7 @@ This is CMPUT404 project. This is a distributed social network. Written by:
 
 ## Wiki Structure
 This project wiki contains the following parts
-- API endpoints
+- [API endpoints](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/API-Endpoints)
 - Project structure
 - Accomplished user stories
 - Page explanation
