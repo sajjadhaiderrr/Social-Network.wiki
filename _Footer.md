@@ -1,1 +1,0 @@
-[LICENSE](https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/LICENSE)
