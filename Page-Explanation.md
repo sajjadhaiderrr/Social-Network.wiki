@@ -34,5 +34,51 @@ The navigation bar allows user to:
 * View his/her own profile.
 * View his/her friends.
 * View his/her own posts.
+* View friend requests he/she received.
 * Search other user on local server based on `display name`.
 * Logout.
+
+***
+### Profile Page
+[[https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/doc/screenshot/myprofile.PNG|alt=myprofile]]
+Above image is an example of *my profile page*.
+
+The left card shows:
+* Statistics of current user. Such as number of friends, followers, etc.
+* Personal information. Such as github url, host, etc.
+* User can click the *Edit* button to edit his/her profile.
+
+The right section shows:
+* All posts made by current user.
+* User can edit posts.
+* User can delete posts.
+* User can add comments on posts.
+
+[[https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/doc/screenshot/otherprofile.PNG|alt=otherprofile]]
+Above image is an example of *other author's profile page*.
+The left card shows:
+* Statistics of current user. Such as number of friends, made posts etc. Note that number of followers and authors following will only be shown when viewing other authors on local server.
+* Personal information. Such as github url, host, etc.
+* User can click the *Follow/Unfollow* button to follow/unfollow the author being viewed. Friend request will be sent when user follows other.
+
+
+***
+### Single Post Page
+[[https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/doc/screenshot/mysinglepost.PNG|alt=mypost]]
+This page shows:
+* A post in a single page.
+* Comments of corresponding post.
+* User can add comments on this post.
+
+***
+### Search Result Page
+[[https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/doc/screenshot/searchresult.PNG|alt=mypost]]
+This page shows:
+* A list of authors as search results.
+* User can click *View More* to view the profile of corresponding author.
+
+***
+### Friend List Page
+[[https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/doc/screenshot/friendlist.PNG|alt=mypost]]
+This page shows:
+* A list of friends of user being viewed.
