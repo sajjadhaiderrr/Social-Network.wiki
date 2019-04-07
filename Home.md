@@ -20,3 +20,4 @@ This project wiki contains the following parts
 - Django Rest framework: https://www.django-rest-framework.org/
 - django-bootstrap4: https://pypi.org/project/django-bootstrap4/
 - showdownjs: http://showdownjs.com/
+- django-cors-headers: https://github.com/ottoyiu/django-cors-headers
