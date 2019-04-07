@@ -253,6 +253,8 @@ Vary: Accept
 
 `PUT`: Edit a single post
 
+`DELETE`: Delete a post
+
 <details><summary>Request</summary>
 <p>
 
@@ -369,7 +371,6 @@ Vary: Accept
 <details><summary>Example PUT</summary>
 <p>
 
-
 `PUT` [posts/029fcb3e-cecb-4795-8a39-ba4887de67c4 (Need to login)](http://conet-socialdistribution.herokuapp.com/posts/029fcb3e-cecb-4795-8a39-ba4887de67c4)
 
 Accounts for testing:
@@ -391,6 +392,28 @@ Request:
 	"visibleTo": ""
 }
 
+Response:
+HTTP 200 OK
+Allow: GET, PUT, DELETE, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+```
+
+</p>
+</details>
+<details><summary>Example DELETE</summary>
+<p>
+
+`DELETE` [posts/029fcb3e-cecb-4795-8a39-ba4887de67c4 (Need to login)](http://conet-socialdistribution.herokuapp.com/posts/029fcb3e-cecb-4795-8a39-ba4887de67c4)
+
+Accounts for testing:
+
+`username`: Dorrryu
+
+`password`: !@#$%^&*
+
+```
 Response:
 HTTP 200 OK
 Allow: GET, PUT, DELETE, HEAD, OPTIONS
