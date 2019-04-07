@@ -402,6 +402,7 @@ Vary: Accept
 
 </p>
 </details>
+
 <details><summary>Example DELETE</summary>
 <p>
 
@@ -424,6 +425,7 @@ Vary: Accept
 
 </p>
 </details>
+
 
 ## Endpoint: <a name="3">`/author/posts`</a>
 
