@@ -745,6 +745,7 @@ Vary: Accept
 </details>
 <details><summary>Example POST</summary>
 <p>
+
 `POST` [/author/posts (Need to login)](http://conet-socialdistribution.herokuapp.com/author/posts)
 
 Accounts for testing:
@@ -844,7 +845,8 @@ GetPostsResponse:
 <details><summary>Example GET</summary>
 <p>
 
-`GET` /author/873de72f-7363-4cdc-b685-1754e9016f1b/posts
+`GET` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/posts](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/posts)
+
 ```
 {
     "query": "posts",
