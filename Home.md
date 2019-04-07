@@ -12,7 +12,7 @@ This project wiki contains the following parts
 - [API endpoints](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/API-Endpoints)
 - [Project structure](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Project-Structure)
 - Accomplished user stories
-- Page explanation
+- [Page explanation](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation)
 
 
 ## Reference
