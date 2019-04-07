@@ -279,7 +279,7 @@ RESPONSE:
 
 </p>
 </details>
-<details><summary>Example POST (Not a requirement of specs.)</summary>
+<details><summary>Example GET(Not a requirement of specs.)</summary>
 <p>
 
 `GET` [/friendrequest (*Include **Authorization** header with user:password")](http://conet-socialdistribution.herokuapp.com/friendrequest)
