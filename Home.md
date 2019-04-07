@@ -10,9 +10,11 @@ This is CMPUT404 project. This is a distributed social network. Written by:
 ## Wiki Structure
 This project wiki contains the following parts
 - [API endpoints](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/API-Endpoints)
-- Project structure
+- [Project structure](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Project-Structure)
 - Accomplished user stories
 - Page explanation
+
+
 ## Reference
 - Django Rest framework: https://www.django-rest-framework.org/
 - django-bootstrap4: https://pypi.org/project/django-bootstrap4/
