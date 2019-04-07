@@ -13,7 +13,7 @@ This project wiki contains the following parts
 - [Project structure](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Project-Structure)
 - Accomplished user stories
 - [Page explanation](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation)
-- [Ajax](#)
+- [Ajax](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Ajax)
 
 
 ## Reference
