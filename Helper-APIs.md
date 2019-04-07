@@ -4,7 +4,9 @@
 *[/author/{author_id}/madepost](#3)*<br>
 
 ## Endpoint: <a name="1">`/author/{author_id}/follower`</a>
-Get a list of users that are following given author.
+
+`GET`: Get a list of users that are following given author.
+
 <details><summary>Request</summary>
 <p>
 
@@ -160,7 +162,9 @@ Vary: Accept
 
 
 ## Endpoint: <a name="2">`/author/{author_id}/following`</a>
-Get a list of authors that current user is following
+
+`GET`: Get a list of authors that current user is following
+
 <details><summary>Request</summary>
 <p>
 
@@ -310,7 +314,7 @@ Vary: Accept
 
 ## Endpoint: <a name="3">`/author/{author_id}/madeposts`</a>
 
-Get a list of posts made by current user
+`GET`: Get a list of posts made by current user
 
 <details><summary>Request</summary>
 <p>
