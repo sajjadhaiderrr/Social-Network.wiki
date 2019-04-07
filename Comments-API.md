@@ -1,6 +1,11 @@
 ## Endpoints List:
 *[/posts/{post_id}/comments](#1)*<br>
 ## Endpoint: <a name="1">`/posts/{post_id}/comments`</a>
+
+`GET`: Get comments of a post.
+
+`POST`: Add a comment to a post.
+
 <details><summary>Request</summary>
 <p>
 
