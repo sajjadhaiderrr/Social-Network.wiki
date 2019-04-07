@@ -3,7 +3,10 @@
 
 ---
 ### Endpoint: <a name="1">*/author/{author_id}*</a>
-##### Request
+
+<details><summary>Request</summary>
+<p>
+
 ```
 /author/{author_id}:
     get:
@@ -25,7 +28,14 @@
               schema:
                 $ref: '#/components/schemas/ExtendAuthorModel'
 ```
-##### Response
+
+</p>
+</details>
+
+
+<details><summary>Response</summary>
+<p>
+
 ```
 ExtendAuthorModel:
       allOf:
@@ -77,7 +87,14 @@ Author:
           description: HATEOS url for Github API
           example: "http://github.com/gjohnson"
 ```
-##### Example: `GET` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b)
+
+</p>
+</details>
+
+<details><summary>Example</summary>
+<p>
+
+`GET` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b)
 ```
 HTTP 200 OK
 Allow: GET, HEAD, OPTIONS
@@ -132,3 +149,5 @@ Vary: Accept
 }
 ```
 
+</p>
+</details>
