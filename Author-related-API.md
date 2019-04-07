@@ -4,7 +4,7 @@
 ---
 ### Endpoint: <a name="1">`/author/{author_id}`</a>
 
-Get every detailed information of author identified by `author_id`.
+`GET`: Get every detailed information of author identified by `author_id`.
 
 <details><summary>Request</summary>
 <p>
