@@ -2,7 +2,7 @@
 *[/author/{author_id}](#1)*<br>
 
 ---
-### Endpoint: <a name="1">*/author/{author_id}*</a>
+### Endpoint: <a name="1">`/author/{author_id}`</a>
 
 <details><summary>Request</summary>
 <p>
