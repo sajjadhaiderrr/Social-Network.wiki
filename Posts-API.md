@@ -469,11 +469,10 @@ GetPostsResponse:
 `GET` [/author/posts (Need to login)](http://conet-socialdistribution.herokuapp.com/author/posts)
 
 Accounts for testing:
-
-`username`: Dorrryu
-
-`password`: !@#$%^&*
-
+```
+username: Dorrryu
+password: !@#$%^&*
+```
 ```
 HTTP 200 OK
 Allow: GET, HEAD, OPTIONS
@@ -740,6 +739,38 @@ Vary: Accept
     ]
 }
 
+```
+
+</p>
+</details>
+<details><summary>Example POST</summary>
+<p>
+`POST` [/author/posts (Need to login)](http://conet-socialdistribution.herokuapp.com/author/posts)
+
+Accounts for testing:
+```
+username: Dorrryu
+password: !@#$%^&*
+```
+```
+REQUEST:
+{
+	"title": "This is a post",
+	"description": "post",
+	"categories": "post",
+	"contentType": "text/plain",
+	"content": " This is a post for testing",
+	"visibility": "PUBLIC",
+	"unlisted": false,
+	"visibleTo": ""
+}
+
+RESPONSE:
+{
+	"query": "createPost",
+	"type": "true",
+	"message": "Post created"
+}
 ```
 
 </p>
