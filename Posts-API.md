@@ -4,6 +4,9 @@
 *[/author/posts](#3)*<br>
 *[/author/{author_id}/posts](#4)*
 ## Endpoint: <a name="1">`/posts`</a>
+
+`GET`: Get a list of public posts on local server
+
 <details><summary>Request</summary>
 <p>
 
@@ -245,6 +248,9 @@ Vary: Accept
 ---
 
 ## Endpoint: <a name="2">`/posts/{post_id}`</a>
+
+`GET`: Get a single post
+
 <details><summary>Request</summary>
 <p>
 
@@ -360,6 +366,11 @@ Vary: Accept
 </details>
 
 ## Endpoint: <a name="3">`/author/posts`</a>
+
+`GET`: Get posts that are visible to the currently authenticated user.
+
+`POST`: Create a post to the currently authenticated user.
+
 <details><summary>Request</summary>
 <p>
 
@@ -735,6 +746,8 @@ Vary: Accept
 </details>
 
 ## Endpoint: <a name="4">`/author/{author_id}/posts`</a>
+
+`GET`: Get all publicly visible posts to current user.
 
 <details><summary>Request</summary>
 <p>
