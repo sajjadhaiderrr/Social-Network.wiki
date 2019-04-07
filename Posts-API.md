@@ -366,6 +366,41 @@ Vary: Accept
 
 </p>
 </details>
+<details><summary>Example PUT</summary>
+<p>
+
+
+`PUT` [posts/029fcb3e-cecb-4795-8a39-ba4887de67c4 (Need to login)](http://conet-socialdistribution.herokuapp.com/posts/029fcb3e-cecb-4795-8a39-ba4887de67c4)
+
+Accounts for testing:
+
+`username`: Dorrryu
+
+`password`: !@#$%^&*
+
+```
+Request:
+{
+	"title": "This is an edit post",
+	"description": "post",
+	"categories": "post",
+	"contentType": "text/plain",
+	"content": "This is a post for testing",
+	"visibility": "PUBLIC",
+	"unlisted": false,
+	"visibleTo": ""
+}
+
+Response:
+HTTP 200 OK
+Allow: GET, PUT, DELETE, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+```
+
+</p>
+</details>
 
 ## Endpoint: <a name="3">`/author/posts`</a>
 
