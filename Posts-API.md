@@ -251,6 +251,8 @@ Vary: Accept
 
 `GET`: Get a single post
 
+`PUT`: Edit a single post
+
 <details><summary>Request</summary>
 <p>
 
