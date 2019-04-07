@@ -1,6 +1,6 @@
 ## Endpoints List:
 *[/author/{author_id}](#1)*<br>
-*[/author/{author_id}/posts](#2)*<br>
+
 ---
 ### Endpoint: <a name="1">*/author/{author_id}*</a>
 ##### Request
@@ -130,25 +130,4 @@ Vary: Accept
         }
     ]
 }
-```
-
----
-
-### Endpoint: <a name="2">*/author/{author_id}/posts*</a>
-```
-get:
-      summary: Get all publicly visible posts to current user
-      description: (all posts made by `author_id` visible to the currently authenticated user)
-      tags:
-        - post
-      parameters:
-        - name: author_id
-          in: path
-          description: Author ID
-          required: true
-          schema:
-            type: string
-      responses:
-        "200":
-          $ref: "#/components/responses/GetPostsResponse"
 ```
