@@ -63,3 +63,5 @@ The following API is used on this page:
 The following API is used on this page:
 * [`GET /posts/{post_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#2)
     * To get detailed information about the post current user is viewing.
+* [`POST /posts/{post_id}/comments`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Comments-API#1)
+    * To add comments on the post identified by `post_id`.
