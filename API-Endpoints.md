@@ -1,6 +1,6 @@
 We have manually split the API endpoints into the following sections:
-- Author related APIs
-- Friend relation related APIs
+- [Author related APIs](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Author-related-API)
+- [Friend relation related APIs](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API)
 - Post related APIs
 - Comment related APIs
 - Helper APIs
