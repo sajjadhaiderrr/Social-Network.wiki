@@ -369,7 +369,7 @@ Vary: Accept
 
 `GET`: Get posts that are visible to the currently authenticated user.
 
-`POST`: Create a post to the currently authenticated user.
+`POST`: Create a post to the currently authenticated user. And this will get validated by back-end server, to see if the request is sent by a local author. If not, post will get denied
 
 <details><summary>Request</summary>
 <p>
