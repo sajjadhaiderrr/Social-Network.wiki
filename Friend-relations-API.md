@@ -5,8 +5,10 @@
 
 ---
 
-### Endpoint: <a name="1">*/author/{author_id}/friends*</a>
-##### Request
+### Endpoint: <a name="1">`/author/{author_id}/friends`</a>
+<details><summary>Request</summary>
+<p>
+
 ```
 /author/{author_id}/friends:
     get:
@@ -73,7 +75,12 @@
         '200':
           $ref: '#/components/responses/IfFriendsResponse'
 ```
-##### Response
+
+</p>
+</details>
+<details><summary>Response</summary>
+<p>
+
 ```
 IfFriendsResponse:
       description: OK
@@ -95,7 +102,13 @@ IfFriendsResponse:
                 example: ['http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013', 'http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891']
 
 ```
-##### Example: `GET` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends)
+
+</p>
+</details>
+<details><summary>Example GET</summary>
+<p>
+
+`GET` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends)
 ```
 HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
@@ -110,7 +123,13 @@ Vary: Accept
     ]
 }
 ```
-##### Example: `POST` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends)
+
+</p>
+</details>
+<details><summary>Example POST</summary>
+<p>
+
+`POST` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends)
 ```
 REQUEST:
 {
@@ -127,10 +146,15 @@ RESPONSE:
 
 ```
 
+</p>
+</details>
+
 ---
 
-### Endpoint: <a name="2">*/friendrequest*</a>
-##### Request
+### Endpoint: <a name="2">`/friendrequest`</a>
+<details><summary>Request</summary>
+<p>
+
 ```
 /friendrequest:
     post:
@@ -181,7 +205,12 @@ RESPONSE:
         '200':
           $ref: '#/components/responses/MakeFriendRequestResponse'
 ```
-##### Response
+
+</p>
+</details>
+<details><summary>Response</summary>
+<p>
+
 ```
 MakeFriendRequestResponse:
       description: Make friend request response
@@ -199,7 +228,13 @@ MakeFriendRequestResponse:
                 type: string
                 example: 'Friend request sent'
 ```
-##### Example: `POST` [/friendrequest (*Include **Authorization** header with user:password")](http://conet-socialdistribution.herokuapp.com/friendrequest)
+
+</p>
+</details>
+<details><summary>Example POST</summary>
+<p>
+
+`POST` [/friendrequest (*Include **Authorization** header with user:password")](http://conet-socialdistribution.herokuapp.com/friendrequest)
 ```
 REQUEST:
 {
@@ -225,10 +260,15 @@ RESPONSE:
 }
 ```
 
+</p>
+</details>
+
 ---
 
-### Endpoint: <a name="3">*/author/{author1_id}/friends/{author2_id}*</a>
-##### Request
+### Endpoint: <a name="3">`/author/{author1_id}/friends/{author2_id}`</a>
+<details><summary>Request</summary>
+<p>
+
 ```
 /author/{author1_id}/friends/{author2_id}:
     get:
@@ -256,7 +296,13 @@ RESPONSE:
           schema:
             type: string
 ```
-##### Response
+
+</p>
+</details>
+
+<details><summary>Response</summary>
+<p>
+
 ```
 responses:
         "200":
@@ -282,7 +328,14 @@ responses:
                         "http://host2/author/ae345d54-75b4-431b-adb2-fb6b9e547891",
                       ]
 ```
-##### Example: `GET` [author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends/902f61fd-9513-49cf-9722-17d40230976d](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends/902f61fd-9513-49cf-9722-17d40230976d)
+
+</p>
+</details>
+
+<details><summary>Example GET</summary>
+<p>
+
+`GET` [author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends/902f61fd-9513-49cf-9722-17d40230976d](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends/902f61fd-9513-49cf-9722-17d40230976d)
 ```
 HTTP 200 OK
 Allow: GET, HEAD, OPTIONS
@@ -298,3 +351,6 @@ Vary: Accept
     ]
 }
 ```
+
+</p>
+</details>
