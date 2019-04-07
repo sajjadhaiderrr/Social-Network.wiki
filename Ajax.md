@@ -1,39 +1,65 @@
 # Usage of Ajax
-Ajax is used almost everywhere in our project.
+Ajax is used almost everywhere in our project. The identity of current user (the user who initiated the request) will be identified by a header `x-request-user-id: request_user_id`. `request_user_id` will be declared as long as the page is loaded, by `request.user.id`.
 
+***
 
-### Home Page
+### [Home Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#home-page)
 The following APIs are used:
-* [`/author/{author_id}/friends`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#1)
+* [`GET /author/{author_id}/friends`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#1)
     * To get the number of friends of current user.
-* `/author/{author_id}/madepost`
-    * To get the number of post made by current user.
-* `/author/{author_id}/follower`
-    * To get the number of followers of current user.
-* `/author/{author_id}/following`
-    * To get the number of authors that current user is following.
-* [`/author/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#1)
+* [`GET /author/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#1)
     * To get all posts visible to current user.
-* `/post/view/github`
+* `GET /author/{author_id}/madepost`
+    * To get the number of post made by current user.
+* `GET /author/{author_id}/follower`
+    * To get the number of followers of current user.
+* `GET /author/{author_id}/following`
+    * To get the number of authors that current user is following.
+* `GET /posts/view/github`
     * To get all github feeds.
+* [`POST /posts/{post_id}/comments`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Comments-API#1)
+    * To add comments on the post identified by `post_id`.
 
-### Profile Page
+***
+
+### [Profile Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#profile-page)
+APIs used in this page are mainly based on user being viewed (the author current user is watching). 
+
 The following APIs are used:
-* [`/author/{user_be_viewed_id}/friends`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#1)
+* [`GET /author/{user_be_viewed_id}/friends`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#1)
     * To get the number of friends of user being viewed.
-* [`/author/{user_be_viewed_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Author-related-API#1)
-    * To get the profile of current user.
-* [`/author/{user_be_viewed_id}/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#4)
+* [`GET /author/{user_be_viewed_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Author-related-API#1)
+    * To get the profile of user being viewed.
+* [`GET /author/{user_be_viewed_id}/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#4)
     * To get the number of posts made by user being viewed that are visible to current user.
     * To get the posts made by user being viewed that are visible to current user.
     * This API is used twice for different purposes. 
         * The first usage is for updating the statistics showing on the profile card on the left.
         * The second usage is for populating the post cards showing on the right.
+* [`POST /posts/{post_id}/comments`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Comments-API#1)
+    * To add comments on the post identified by `post_id`.
+
+The following API are used only when user are viewing other user's profile page:
+* [`POST /friendrequest`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#2)
+    * To send friend request to the user being viewed.
 
 The following APIs are used only when viewing profile of authors who are on local server:
-* `/author/{user_be_viewed_id}/follower`
+* `GET /author/{user_be_viewed_id}/follower`
     * To get the number of followers of user being viewed.
-* `/author/{user_be_viewed_id}/following`
+* `GET /author/{user_be_viewed_id}/following`
     * To get the number of authors that user being viewed is following.
 
 
+***
+
+### [Friend List Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#friend-list-page)
+The following API is used on this page:
+* [`GET /author/{user_be_viewed_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Author-related-API#1)
+    * To get detailed information about friends of user being viewed
+
+***
+
+### [Single Post Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#single-post-page)
+The following API is used on this page:
+* [`GET /posts/{post_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#2)
+    * To get detailed information about the post current user is viewing.
