@@ -201,9 +201,11 @@ RESPONSE:
                     url:
                       type: string
                       example: 'http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281'
-      responses:
-        '200':
-          $ref: '#/components/responses/MakeFriendRequestResponse'
+      get: (This is not in spec. We implement this by our own use.)
+          summary: Get number of friend requests that are not respond by current user
+          tags:
+              - friends
+         
 ```
 
 </p>
@@ -227,6 +229,21 @@ MakeFriendRequestResponse:
               message:
                 type: string
                 example: 'Friend request sent'
+
+GetFriendRequestResponse:
+    description: Get number of friend requests that are not respond by current user
+    content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              query:
+                type: string
+                example: 'friendrequest_count'
+              counts:
+                type: integer
+                example: '0'
+
 ```
 
 </p>
@@ -257,6 +274,20 @@ RESPONSE:
       "query": "friendrequest", 
       "message": "Your friend request is sent successfully.", 
       "success": true
+}
+```
+
+</p>
+</details>
+<details><summary>Example POST (Not a requirement of specs.)</summary>
+<p>
+
+`GET` [/friendrequest (*Include **Authorization** header with user:password")](http://conet-socialdistribution.herokuapp.com/friendrequest)
+```
+RESPONSE:
+{
+      "query": "friendrequest_count", 
+      "counts":0
 }
 ```
 
