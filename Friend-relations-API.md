@@ -95,7 +95,7 @@ IfFriendsResponse:
                 example: ['http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013', 'http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891']
 
 ```
-##### Example: GET [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends)
+##### Example: `GET` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends)
 ```
 HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
@@ -110,7 +110,7 @@ Vary: Accept
     ]
 }
 ```
-##### Example: POST [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends)
+##### Example: `POST` [/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends)
 ```
 REQUEST:
 {
@@ -199,7 +199,7 @@ MakeFriendRequestResponse:
                 type: string
                 example: 'Friend request sent'
 ```
-##### Example: POST [/friendrequest (*Include **Authorization** header with user:password")](http://conet-socialdistribution.herokuapp.com/friendrequest)
+##### Example: `POST` [/friendrequest (*Include **Authorization** header with user:password")](http://conet-socialdistribution.herokuapp.com/friendrequest)
 ```
 REQUEST:
 {
@@ -282,7 +282,7 @@ responses:
                         "http://host2/author/ae345d54-75b4-431b-adb2-fb6b9e547891",
                       ]
 ```
-##### Example: GET [author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends/902f61fd-9513-49cf-9722-17d40230976d](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends/902f61fd-9513-49cf-9722-17d40230976d)
+##### Example: `GET` [author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends/902f61fd-9513-49cf-9722-17d40230976d](http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/friends/902f61fd-9513-49cf-9722-17d40230976d)
 ```
 HTTP 200 OK
 Allow: GET, HEAD, OPTIONS
