@@ -1,6 +1,20 @@
 # Usage of Ajax
 Ajax is used almost everywhere in our project. The identity of current user (the user who initiated the request) will be identified by a header `x-request-user-id: request_user_id`. `request_user_id` will be declared as long as the page is loaded, by `request.user.id`.
 
+In order to determine which host we should send request, we append a parameter `host` to the url that has possibility the content are from remote server. For example, when viewing home page, current user is intending to check another author's profile. Then the url he/she is directing to is `http://our-host.com/author/user-be-viewed-id/info/?host=host-user-be-viewed-located`. Therefore, when back end receive this url, the host that content comes from is identified. And this information will be given to front-end when rendering the profile page. Then, the front end can send required requests to the host given by back end, which is the host where content should be got.
+
+#### Here is an example:
+When I am on my home page: `http://conet-socialdistribution.herokuapp.com/author/7afa94d2-0e2f-41b4-947e-7fa46a91375b/`.
+
+I decide to see another user's profile, and the profile link is: `http://conet-socialdistribution.herokuapp.com/author/902f61fd-9513-49cf-9722-17d40230976d/info/?host=https://myblog-cool.herokuapp.com/`.
+
+The back end get the author's id `902f61fd-9513-49cf-9722-17d40230976d`, the host this user is located `https://myblog-cool.herokuapp.com/`. Then the back end will looks for the Node object with host `https://myblog-cool.herokuapp.com/`, and get the username and password of that node object.
+
+Then, back end will send `current_user_id`, `user_be_viewed_id`, and remote information to the front end when rendering. 
+
+In the end, front end receives everything back end passed. And send required requests to `https://myblog-cool.herokuapp.com/` to get information we need.
+
+
 In front end, the following APIs are sent via `XMLHTTPRequest`:
 * [`GET /author/{author_id}/friends`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#1)
 * [`GET /author/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#1)
@@ -10,13 +24,82 @@ In front end, the following APIs are sent via `XMLHTTPRequest`:
 * [`GET /friendrequest`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#2)
 * [`GET /posts/{post_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#2)
 * `GET /posts/view/github`
+* [`POST /friendrequest`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#2)
 
 The following APIs are sent via `fetch`:
 * [`POST /posts/{post_id}/comments`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Comments-API#1)
 * [`PUT /posts/{post_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#endpoint-authorposts)
 * [`POST /author/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#endpoint-authorposts)
+
+### XMLHttpRequest() POST function:
+Since we only send `POST` request to our own server when we are using `XMLHttpRequest()`, we have only header `x-csrftoken` to authenticate current user. 
+```javascript
+// function to send JSON Http post request
+function sendJSONHTTPPost(url, objects, callback, remote={}) {
+    var xhr = new XMLHttpRequest();
+    xhr.onreadystatechange = function () {
+        if (xhr.readyState == 4) {
+            try {
+                callback(xhr.response);
+            }
+            catch (e) {
+                console.log('XHR Error: ' + e.name);
+            }
+        }
+    };
+    if (xhr.overrideMimeType) {
+        xhr.overrideMimeType("application/json");
+    }
+    xhr.open("POST", url);
+    xhr.setRequestHeader("Content-Type", "application/json");
+    xhr.setRequestHeader("Accept", "application/json");
+    xhr.setRequestHeader("x-csrftoken", csrf_token);    // csrf_token is global. Initiated as long as each page is loaded.
+    xhr.send(JSON.stringify(objects));
+}
+```
+
+### XMLHttpRequest() GET Function
+
+```javascript
+function sendJSONHTTPGet(url, objects, callback, remote={}) {
+    var xhr = new XMLHttpRequest();
+    xhr.onreadystatechange = function () {
+        if (xhr.readyState == 4) {
+            if (xhr.status == 200) {
+                callback(xhr.response);
+            }
+
+        }
+    };
+    if (xhr.overrideMimeType) {
+        xhr.overrideMimeType("application/json");
+    }
+    xhr.open("GET", url);
+    xhr.setRequestHeader("Content-Type", "application/json");
+    xhr.setRequestHeader("Accept", "application/json");
+    
+    // if remote is an empty onject. We know it's a local server reqeust. Use x-csrf-token
+    // Else, it's a remote request. Use Authorization
+    if (Object.keys(remote).length === 0 && remote.constructor === Object) {
+        xhr.setRequestHeader("x-csrftoken", csrf_token);
+    } else {
+        xhr.setRequestHeader("Authorization", "Basic " + btoa(remote.username + ":" + remote.password));
+    }
+    
+    // try to set x-request-user-id header.
+    try{
+        xhr.setRequestHeader("x-request-user-id", request_user_id);
+    }catch{
+        console.log("no");
+    }
+    xhr.send(JSON.stringify(objects));
+}
+```
 ***
 
+
+
+# Ajax in each page
 ### [Home Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#home-page)
 The following APIs are used:
 * [`GET /author/{author_id}/friends`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#1)
@@ -64,6 +147,7 @@ The following API is used only when user are viewing his/her own profile page:
 The following API is used only when user are viewing other user's profile page:
 * [`POST /friendrequest`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#2)
     * To send friend request to the user being viewed.
+    * We send this `POST` request to our own server, in order to check if the `user_being_viewed` is stored in our local database or not. If not, another `POST` request will sent through back-end to the server `user_being_viewed` is located.
 
 The following APIs are used only when viewing profile of authors who are on local server:
 * [`GET /author/{author_id}/follower`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Helper-APIs#1)
