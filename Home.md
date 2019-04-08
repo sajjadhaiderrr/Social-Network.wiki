@@ -14,7 +14,7 @@ This project wiki contains the following parts
 - [Accomplished user stories](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Accomplished-User-Stories)
 - [Page explanation](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation)
 - [Ajax](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Ajax)
-
+- [Models](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Models)
 
 ## Reference
 - Django Rest framework: https://www.django-rest-framework.org/
