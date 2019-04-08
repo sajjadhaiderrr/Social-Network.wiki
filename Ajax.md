@@ -95,6 +95,82 @@ function sendJSONHTTPGet(url, objects, callback, remote={}) {
     xhr.send(JSON.stringify(objects));
 }
 ```
+### Fetch POST function:
+This is an example of accepting a friendrequest via fetch
+```javascript
+fetch(url, {
+        method: "POST",
+        mode: "cors",
+        credentials: "same-origin",
+        headers: {
+            "x-csrftoken": csrf_token,
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(sendObjcet),
+}).then(res=>{
+        if (res.status == 200)
+            fetchGetRequest('/notification')
+            .then(res=>window.location.reload(true));
+        else
+            return res.json();
+}).then(data=>alert(data['message']));
+
+```
+### Fetch GET function:
+```javascript
+This is an example how does the normal GET request is sent via fetch
+fetch(url, {
+        method: "GET",
+        mode: "cors",
+        credentials: "same-origin",
+        headers: {
+            "Accept": "application/json"
+        }
+});
+```
+### Fetch DELETE function:
+This is an example of a post being deleted via fetch
+```javascript
+fetch(url, {
+    method: "DELETE",
+    mode: "cors",
+    cache: "no-cache",
+    credentials: "same-origin",
+    headers: {
+        "x-csrftoken": csrf_token
+    },
+    redirect: "follow",
+    referrer: "no-referrer",
+})
+.then(response => {
+  if (response.status === 204)  {
+    window.location.reload(true);
+  }
+  else
+  {
+    alert(response.status);
+  }
+});
+```
+### Fetch PUT function
+This is an example of editing user profile via fetch
+```javascript
+fetch(url, {
+        method: "PUT",
+        mode: "cors",
+        credentials: "same-origin",
+        headers: {
+            "Content-Type": "application/json",
+            "x-csrftoken": csrf_token,
+        },
+        body: JSON.stringify(profileInfo),
+    }).then(res => {
+        if(res.status == 400)
+            console.log("input data is invalid");
+        else
+            window.location.reload(true);
+});
+```
 ***
 
 
