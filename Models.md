@@ -1,4 +1,4 @@
-##Author
+## Author
 `Author` class inherent from `django.contrib.auth.models.AbstractUser`.
 ```python
 class Author(AbstractUser):
