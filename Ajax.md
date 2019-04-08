@@ -1,6 +1,19 @@
 # Usage of Ajax
 Ajax is used almost everywhere in our project. The identity of current user (the user who initiated the request) will be identified by a header `x-request-user-id: request_user_id`. `request_user_id` will be declared as long as the page is loaded, by `request.user.id`.
 
+In front end, the following APIs are sent via `XMLHTTPRequest`:
+* [`GET /author/{author_id}/friends`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#1)
+* [`GET /author/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#1)
+* [`GET /author/{author_id}/madepost`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Helper-APIs#3)
+* [`GET /author/{author_id}/follower`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Helper-APIs#1)
+* [`GET /author/{author_id}/following`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Helper-APIs#2)
+* [`GET /friendrequest`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Friend-relations-API#2)
+* [`GET /posts/{post_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#2)
+* `GET /posts/view/github`
+
+The following APIs are sent via `fetch`:
+* [`POST /posts/{post_id}/comments`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Comments-API#1)
+
 ***
 
 ### [Home Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#home-page)
