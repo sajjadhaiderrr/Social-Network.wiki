@@ -11,7 +11,7 @@ This is CMPUT404 project. This is a distributed social network. Written by:
 This project wiki contains the following parts
 - [API endpoints](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/API-Endpoints)
 - [Project structure](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Project-Structure)
-- Accomplished user stories
+- [Accomplished user stories](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Accomplished-User-Stories)
 - [Page explanation](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation)
 - [Ajax](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Ajax)
 
