@@ -12,6 +12,9 @@ class Author(AbstractUser):
 
 ### Friendship
 We are using two tuples to maintain for one friendship. A Friendship object with `init_id = {Author A}` and `recv_id = {Author B}` means **"Author A is following Author B"**. When **"Author B is following Author A"** as well, the system will treat them as **friends**. 
+
+`state` records the state of friend request. If it is 0, in previous case, Author B will get notified that Author A is following him/her. If it is 1, it means Author B have responded the requests, either have followed back or ignored. Therefore, Author B will not get notified anymore. If Author B follows back, a new `Friendship` object will be created with `init_id = Author B`, `recv_id = Author A`, and `state = 1`. So that they Author A won't get notified by this request.
+
 ```python
 class Friendship(models.Model):
     init_id = models.ForeignKey(Author, on_delete=models.CASCADE, related_name='friends')
