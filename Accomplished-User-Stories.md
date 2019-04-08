@@ -4,7 +4,8 @@
 - As an author, posts I create be private to me
 - As an author, posts I create be private to another author
 - As an author, posts I create be private to my friends
-- [As an author, posts I create be private to friends of friends](#)
+- As an author, posts I create be private to friends of friends
+    - This is only work for friends of friends on local server.
 - As an author, posts I create be private to only friends on my host
 - As an author, posts I create can be public
 - As an author, posts I make can be in simple plain text
@@ -13,8 +14,8 @@
 - As a server admin, I want to host multiple authors on my server
 - As a server admin, I want to share or not share posts with users on other servers.
 - As a server admin, I want to share or not share images with users on other servers.
-- [As an author, I want to pull in my github activity to my "stream"](#)
-- [As an author, I want to post posts to my "stream"](#)
+- As an author, I want to pull in my github activity to my "stream"
+- As an author, I want to post posts to my "stream"
 - As an author, I want to delete my own posts.
 - As an author, I want to befriend local authors
 - As an author, I want to befriend remote authors
