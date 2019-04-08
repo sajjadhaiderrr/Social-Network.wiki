@@ -13,7 +13,8 @@ In front end, the following APIs are sent via `XMLHTTPRequest`:
 
 The following APIs are sent via `fetch`:
 * [`POST /posts/{post_id}/comments`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Comments-API#1)
-
+* [`PUT /posts/{post_id}`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#endpoint-authorposts)
+* [`POST /author/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#endpoint-authorposts)
 ***
 
 ### [Home Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#home-page)
@@ -87,10 +88,14 @@ The following API is used on this page:
 * [`POST /posts/{post_id}/comments`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Comments-API#1)
     * To add comments on the post identified by `post_id`.
 
+***
+
 ### [Create Post Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#create-post-page)
 The following API is used on this page:
 * [`POST /author/posts`](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Posts-API#endpoint-authorposts)
     * To create a post.
+
+***
 
 ### [Edit Post Page](https://github.com/sajjadhaiderrr/CMPUT404-Project/wiki/Page-Explanation#edit-post-page)
 The following API is used on this page:
