@@ -78,7 +78,20 @@ This page shows:
 * User can click *View More* to view the profile of corresponding author.
 
 ***
+
 ### Friend List Page
 [[https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/doc/screenshot/friendlist.PNG|alt=mypost]]
 This page shows:
 * A list of friends of user being viewed.
+
+### Create Post Page
+[[https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/doc/screenshot/createpost.PNG|alt=Login]]
+This page is for creating post. User can select post type among `markdown`, `plain text`, `jpeg`, `png`, `application`. 
+
+Content text box will be activated only when `markdown` or `plain text` is selected. 
+
+### Edit Post Page
+[[https://github.com/sajjadhaiderrr/CMPUT404-Project/blob/master/doc/screenshot/createpost.PNG|alt=Login]]
+This page is for editing post. User can select post type among `markdown`, `plain text`, `jpeg`, `png`, `application`. 
+
+Content text box will be activated only when `markdown` or `plain text` is selected. 
