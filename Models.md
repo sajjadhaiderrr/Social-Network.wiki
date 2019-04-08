@@ -1,4 +1,4 @@
-### Author
+##Author
 `Author` class inherent from `django.contrib.auth.models.AbstractUser`.
 ```python
 class Author(AbstractUser):
@@ -10,7 +10,7 @@ class Author(AbstractUser):
     url = models.URLField(default="", max_length=100)
 ```
 
-### Friendship
+## Friendship
 We are using two tuples to maintain for one friendship. A Friendship object with `init_id = {Author A}` and `recv_id = {Author B}` means **"Author A is following Author B"**. When **"Author B is following Author A"** as well, the system will treat them as **friends**. 
 
 `state` records the state of friend request. If it is 0, in previous case, Author B will get notified that Author A is following him/her. If it is 1, it means Author B have responded the requests, either have followed back or ignored. Therefore, Author B will not get notified anymore. If Author B follows back, a new `Friendship` object will be created with `init_id = Author B`, `recv_id = Author A`, and `state = 1`. So that they Author A won't get notified by this request.
@@ -26,7 +26,7 @@ class Friendship(models.Model):
     state = models.IntegerField(default=0)
 ```
 
-### Node
+## Node
 This model is used for validation of remote nodes. 
 
 `authUser` is an `Author` object we create for remote node **before** connecting. This is used for us to identify remote nodes. Remote nodes needs to send the hashed username and password to our server in order to access information. 
@@ -45,7 +45,7 @@ class Node(models.Model):
     remotePassword = models.CharField(max_length=200)
 ```
 
-### Post
+## Post
 `postauthor` is a foreign key of `Post` object. Therefore, if an author is deleted, his/her posts will be removed as well.
 ```python
 class Post(models.Model):
@@ -73,7 +73,7 @@ class Post(models.Model):
     unlisted = models.BooleanField(default=False)
 ```
 
-### Comment
+## Comment
 `post` is the foreign key of `Comment` object. Therefore, if a post is deleted, its comments will be deleted as well.
 ```python
 class Comment(models.Model):
