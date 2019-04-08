@@ -117,8 +117,8 @@ fetch(url, {
 
 ```
 ### Fetch GET function:
-```javascript
 This is an example how does the normal GET request is sent via fetch
+```javascript
 fetch(url, {
         method: "GET",
         mode: "cors",
