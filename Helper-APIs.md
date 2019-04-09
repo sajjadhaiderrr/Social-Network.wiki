@@ -2,6 +2,7 @@
 *[/author/{author_id}/follower](#1)*<br>
 *[/author/{author_id}/following](#2)*<br>
 *[/author/{author_id}/madepost](#3)*<br>
+*[/posts/view/github](#4)*<br>
 
 ## Endpoint: <a name="1">`/author/{author_id}/follower`</a>
 
@@ -679,6 +680,121 @@ Vary: Accept
     ],
     "count": 3
 }
+```
+
+</p>
+</details>
+
+____
+## Endpoint: <a name="1">`/posts/view/github`</a>
+
+`GET`: Get a list of github posts linked to currently authenticated authors account.
+
+<details><summary>Request</summary>
+<p>
+
+```
+get:
+      summary: Get a list of github posts linked to currently authenticated authors account
+```
+
+</p>
+</details>
+<details><summary>Response</summary>
+<p>
+
+```
+response:
+      summary: Get a list of author's followers
+      tags: 
+        - followers
+        - type: object
+            properties:
+              event_message:
+                type: string
+                description: Description of the activity
+                example: JJack27 edited Accomplished-User-Stories
+              avatar_url:
+                type: url
+                description: Url of the github accounts picture
+                example: https://avatars.githubusercontent.com/u/7407727?
+              date:
+                type: date
+                description: Date when activity was done
+                example: 2019-04-08T21:29:21Z
+```
+
+</p>
+</details>
+<details><summary>Example GET</summary>
+<p>
+
+`GET` [/posts/view/github (login required)](http://conet-socialdistribution.herokuapp.com/posts/view/github)
+
+Accounts for testing
+```
+username: Dorrryu
+password:!@#$%^&*
+```
+
+```
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+[
+    {
+        "event_message": "JJack27 edited Accomplished-User-Stories",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T22:22:10Z"
+    },
+    {
+        "event_message": "JJack27 commited \"Update README.md\"",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T21:29:21Z"
+    },
+    {
+        "event_message": "JJack27 commited \"Update README.md\"",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T21:22:41Z"
+    },
+    {
+        "event_message": "JJack27 edited Home",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T20:57:56Z"
+    },
+    {
+        "event_message": "JJack27 commited \"adjust the page size\"\nJJack27 commited \"Merge branch 'master' of https://github.com/sajjadhaiderrr/CMPUT404-Project into andrew\"\nJJack27 commited \"Merge pull request #71 from sajjadhaiderrr/master\n\nfix remote friends bug\"\nJJack27 commited \"fix a bug on viewing remote user's friend page\"\nJJack27 commited \"Merge branch 'andrew' of https://github.com/sajjadhaiderrr/CMPUT404-Project into andrew\"\nJJack27 commited \"testing on disable images on remote server\"\nJJack27 commited \"disable images function on remote request\"\nJJack27 commited \"Merge pull request #72 from sajjadhaiderrr/andrew\n\ndisable image posts function on remote request\"\nJJack27 commited \"Merge pull request #73 from JJack27/master\n\nMerge to origin\"\nJJack27 commited \"Merge pull request #14 from sajjadhaiderrr/master\n\nMerge from origin\"",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T20:55:45Z"
+    },
+    {
+        "event_message": "JJack27 closed pull request \"Merge from origin\"",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T20:55:45Z"
+    },
+    {
+        "event_message": "JJack27 commited \"Merge pull request #7 from sajjadhaiderrr/master\n\nmerge from origin\"\nJJack27 commited \"Merge pull request #8 from sajjadhaiderrr/master\n\nMerge from master\"\nJJack27 commited \"Merge pull request #9 from sajjadhaiderrr/master\n\nMerge github\"\nJJack27 commited \"Merge pull request #10 from sajjadhaiderrr/master\n\nMerge from origin\"\nJJack27 commited \"fix post\"\nJJack27 commited \"Merge pull request #11 from sajjadhaiderrr/frontend\n\nfix post\"\nJJack27 commited \"test front end\"\nJJack27 commited \"Merge pull request #12 from sajjadhaiderrr/frontend\n\ntest front end\"\nJJack27 commited \"rebase\"\nJJack27 commited \"Merge pull request #13 from sajjadhaiderrr/frontend\n\nrebase\"\nJJack27 commited \"test redirect\"\nJJack27 commited \"erge branch 'master' of github.com:JJack27/CMPUT404-Project\"\nJJack27 commited \"test redirect\"\nJJack27 commited \"Merge pull request #73 from JJack27/master\n\nMerge to origin\"",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T20:53:35Z"
+    },
+    {
+        "event_message": "JJack27 closed pull request \"Merge to origin\"",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T20:53:33Z"
+    },
+    {
+        "event_message": "JJack27 opened pull request \"Merge to origin\"",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T20:53:27Z"
+    },
+    {
+        "event_message": "JJack27 commited \"test redirect\"",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7407727?",
+        "date": "2019-04-08T20:50:14Z"
+    }
+]
 ```
 
 </p>
