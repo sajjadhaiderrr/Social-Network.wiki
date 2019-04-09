@@ -705,7 +705,7 @@ get:
 
 ```
 response:
-      summary: Get a list of author's followers
+      summary: Get a list of github posts linked to currently authenticated authors account
       tags: 
         - followers
         - type: object
